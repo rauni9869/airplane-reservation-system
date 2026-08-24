@@ -368,15 +368,11 @@ Natural next steps: seed on empty DB, restore bookings on startup, wire admin fl
 
 ## Resume Highlights
 
-Copy and trim as needed:
-
-- Designed and implemented a console **Airline Reservation System in C++**, using a layered architecture (domain models, service managers, SQLite persistence, and utilities) instead of a single monolithic file.
-- Modeled airline domain entities—**flights, aircraft, seats, airports, passengers, and bookings**—with composition, `enum class` statuses, and clear ownership (`unique_ptr` for users, `shared_ptr` for aircraft).
-- Built an abstract **`User` hierarchy** (`Customer`, `Admin`, `Employee`) with polymorphic menus and role-based session dispatch, including `dynamic_cast` guards so only customers can book or cancel tickets.
-- Implemented **registration and authentication** with unique emails, **OpenSSL SHA-256** password hashing, hashed comparison on login, and hidden password input via POSIX terminal attributes.
-- Persisted users, flights, and bookings in **SQLite**, creating schema on startup and using **prepared statements** for inserts, lookups, and booking-status updates.
-- Delivered a full customer booking pipeline: airport-code search, seat-map display, **double-booking prevention**, class-based fare (Business vs Economy), unique booking IDs, confirmation, and **cancellation with seat release**.
-- Separated UI orchestration (`AirlineSystem`) from business logic (`UserManager`, `FlightManager`, `BookingManager`) to keep the system modular and easier to extend with admin/employee operations.
+- Designed and implemented an **Airline Reservation System in C++**, applying **OOP** (encapsulation, abstraction, inheritance, polymorphism) in a **layered, modular architecture**.
+- Built an abstract `User` base with **hierarchical inheritance** for Customer, Admin, and Employee; used **runtime polymorphism** (virtual functions) and **role-based access control (RBAC)** for role-specific menus.
+- Modeled flights, aircraft, seats, airports, and bookings with **composition** and **RAII smart pointers** (`unique_ptr`, `shared_ptr`) for ownership and memory safety.
+- Implemented **SQLite** persistence with **prepared statements**; secured auth using **OpenSSL SHA-256** hashing, unique emails, and hidden password input.
+- Delivered a booking pipeline with **seat inventory**, **double-booking prevention**, class-based fare, unique IDs, and cancellation with seat release.
 
 ---
 
