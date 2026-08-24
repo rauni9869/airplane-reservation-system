@@ -368,11 +368,10 @@ Natural next steps: seed on empty DB, restore bookings on startup, wire admin fl
 
 ## Resume Highlights
 
-- Designed and implemented an **Airline Reservation System in C++**, applying **OOP** (encapsulation, abstraction, inheritance, polymorphism) in a **layered, modular architecture**.
-- Built an abstract `User` base with **hierarchical inheritance** for Customer, Admin, and Employee; used **runtime polymorphism** (virtual functions) and **role-based access control (RBAC)** for role-specific menus.
-- Modeled flights, aircraft, seats, airports, and bookings with **composition** and **RAII smart pointers** (`unique_ptr`, `shared_ptr`) for ownership and memory safety.
-- Implemented **SQLite** persistence with **prepared statements**; secured auth using **OpenSSL SHA-256** hashing, unique emails, and hidden password input.
-- Delivered a booking pipeline with **seat inventory**, **double-booking prevention**, class-based fare, unique IDs, and cancellation with seat release.
+- Designed and implemented an **Airline Reservation System in C++** using **OOP** (encapsulation, abstraction, inheritance, polymorphism) in a **layered, modular architecture**.
+- Built an abstract `User` class with **hierarchical inheritance** (Customer, Admin, Employee), **runtime polymorphism** (virtual functions), and **RBAC**.
+- Applied **composition** and **RAII** (`unique_ptr`, `shared_ptr`); persisted data in **SQLite** with **prepared statements**; secured auth with **OpenSSL SHA-256**.
+- Developed booking with **seat inventory**, **double-booking prevention**, class-based fare, unique IDs, and cancellation with seat release.
 
 ---
 
